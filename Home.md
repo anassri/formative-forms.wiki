@@ -1,0 +1,1 @@
+This project is a form practice project that accepts a few inputs and creates a list of users. It has validation builts in and is utilizing the express server
